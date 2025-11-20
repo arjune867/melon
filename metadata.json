@@ -1,0 +1,5 @@
+{
+  "name": "MiChat Clone with Gemini AI",
+  "description": "A clone of a popular chat application featuring a new AI-powered chatbot assistant using Google Gemini 3 Pro Preview.",
+  "requestFramePermissions": []
+}
